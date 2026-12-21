@@ -1,0 +1,41 @@
+{
+  "title": "What happens when you save a vacation",
+  "subtext": "From the booking dialog to the database and back to every view",
+  "hops": [
+    {
+      "label": "Vacation dialog",
+      "description": "VacationModal.tsx",
+      "icon": "tabler:calendar-plus"
+    },
+    {
+      "label": "Query hook",
+      "description": "useCreatePeriod()",
+      "icon": "thesvg-color:react-query",
+      "via": "onSubmit"
+    },
+    {
+      "label": "API client",
+      "description": "src/api/client.ts",
+      "icon": "thesvg-color:typescript",
+      "via": "mutate"
+    },
+    {
+      "label": "Express route",
+      "description": "POST /api/v1/periods",
+      "icon": "thesvg-color:nodedotjs",
+      "via": "HTTP, JSON"
+    },
+    {
+      "label": "SQLite",
+      "description": "insertPeriod() in db.ts",
+      "icon": "thesvg-color:sqlite",
+      "via": "better-sqlite3"
+    },
+    {
+      "label": "Views refresh",
+      "description": "Dashboard, year, month, list",
+      "icon": "tabler:layout-dashboard",
+      "via": "201, refetch"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "title": "My Holiday · System context",
+  "subtext": "C4 level 1 · who uses the vacation planner and what it connects to",
+  "system": {
+    "label": "My Holiday",
+    "description": "Vacation planner, Germany",
+    "icon": "tabler:beach"
+  },
+  "actors": [
+    {
+      "label": "Employee",
+      "description": "Plans annual leave",
+      "icon": "tabler:user",
+      "relation": "Plans vacation days"
+    },
+    {
+      "label": "Power user / AI agent",
+      "description": "Scripts via terminal",
+      "icon": "tabler:robot",
+      "relation": "Automates bookings"
+    }
+  ],
+  "externals": [
+    {
+      "label": "ferien-api.de",
+      "description": "German school holidays",
+      "icon": "tabler:school",
+      "relation": "Fetches school holidays"
+    },
+    {
+      "label": "Calendar app",
+      "description": "Apple, Google, Outlook",
+      "icon": "tabler:calendar",
+      "relation": "Exports ICS files"
+    },
+    {
+      "label": "Spreadsheet",
+      "description": "Excel, CSV backups",
+      "icon": "thesvg-color:microsoft-excel",
+      "relation": "Imports, exports CSV"
+    }
+  ]
+}

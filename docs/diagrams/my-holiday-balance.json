@@ -1,0 +1,18 @@
+{
+  "title": "From allowance to days left",
+  "subtext": "Example: 30-day allowance, two full months of parental leave, 18 days booked. Carry-over is tracked separately.",
+  "value": 30,
+  "beforeLabel": "Allowance",
+  "afterLabel": "Days left",
+  "suffix": " days",
+  "changes": [
+    {
+      "label": "Parental leave",
+      "value": -5
+    },
+    {
+      "label": "Booked vacation",
+      "value": -18
+    }
+  ]
+}

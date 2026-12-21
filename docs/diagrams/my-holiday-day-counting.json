@@ -1,0 +1,82 @@
+{
+  "title": "How a vacation day is counted",
+  "subtext": "Applied to every day of a booking, using the public holidays of your Bundesland",
+  "nodes": [
+    {
+      "id": "start",
+      "label": "Next day of the booking",
+      "kind": "start"
+    },
+    {
+      "id": "free",
+      "label": "Weekend or public holiday?",
+      "kind": "decision"
+    },
+    {
+      "id": "zero",
+      "label": "Costs no vacation",
+      "kind": "end"
+    },
+    {
+      "id": "half",
+      "label": "Booked as a half day?",
+      "kind": "decision"
+    },
+    {
+      "id": "halfend",
+      "label": "Costs half a day",
+      "kind": "end"
+    },
+    {
+      "id": "eve",
+      "label": "24 or 31 December?",
+      "kind": "decision"
+    },
+    {
+      "id": "eveend",
+      "label": "Costs half a day",
+      "kind": "end"
+    },
+    {
+      "id": "full",
+      "label": "Costs one full day",
+      "kind": "end"
+    }
+  ],
+  "edges": [
+    {
+      "from": "start",
+      "to": "free"
+    },
+    {
+      "from": "free",
+      "to": "half",
+      "label": "No"
+    },
+    {
+      "from": "free",
+      "to": "zero",
+      "label": "Yes"
+    },
+    {
+      "from": "half",
+      "to": "eve",
+      "label": "No"
+    },
+    {
+      "from": "half",
+      "to": "halfend",
+      "label": "Yes"
+    },
+    {
+      "from": "eve",
+      "to": "full",
+      "label": "No"
+    },
+    {
+      "from": "eve",
+      "to": "eveend",
+      "label": "Yes"
+    }
+  ]
+}

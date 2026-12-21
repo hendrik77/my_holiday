@@ -1,0 +1,79 @@
+{
+  "title": "Running My Holiday beyond localhost",
+  "subtext": "Recommended setup from SECURITY.md: authenticating reverse proxy in front, API_TOKEN set",
+  "groups": [
+    {
+      "name": "Internet",
+      "description": "Untrusted"
+    },
+    {
+      "name": "Reverse proxy",
+      "description": "Your authentication layer"
+    },
+    {
+      "name": "Home server",
+      "description": "Docker host, port 3001"
+    },
+    {
+      "name": "App data",
+      "description": "Mounted volume"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "browser",
+      "label": "Web browser",
+      "description": "Employee, any device",
+      "icon": "tabler:world",
+      "group": "Internet"
+    },
+    {
+      "id": "proxy",
+      "label": "nginx or Authelia",
+      "description": "TLS and login",
+      "icon": "tabler:shield-lock",
+      "group": "Reverse proxy"
+    },
+    {
+      "id": "cli",
+      "label": "CLI or AI agent",
+      "description": "Sends bearer token",
+      "icon": "tabler:terminal-2",
+      "group": "Home server"
+    },
+    {
+      "id": "app",
+      "label": "My Holiday",
+      "description": "API and web app",
+      "icon": "thesvg-color:nodedotjs",
+      "group": "Home server"
+    },
+    {
+      "id": "db",
+      "label": "SQLite database",
+      "description": "./data/my-holiday.db",
+      "icon": "thesvg-color:sqlite",
+      "group": "App data"
+    }
+  ],
+  "edges": [
+    {
+      "from": "browser",
+      "to": "proxy",
+      "label": "HTTPS + login"
+    },
+    {
+      "from": "proxy",
+      "to": "app",
+      "label": "Bearer token"
+    },
+    {
+      "from": "cli",
+      "to": "app"
+    },
+    {
+      "from": "app",
+      "to": "db"
+    }
+  ]
+}

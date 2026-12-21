@@ -1,0 +1,32 @@
+{
+  "title": "Where My Holiday is going",
+  "subtext": "The five roadmap pillars from VISION.md; each can ship independently",
+  "center": "My Holiday",
+  "segments": [
+    {
+      "title": "Personal planning",
+      "description": "Multi-year view, printable plan, live calendar subscription",
+      "icon": "tabler:user"
+    },
+    {
+      "title": "v3 Multi-user",
+      "description": "Logins, shared calendars and an upgraded data layer",
+      "icon": "tabler:users"
+    },
+    {
+      "title": "v4 Company planner",
+      "description": "Approvals, staffing rules and HR tools for organisations",
+      "icon": "tabler:building"
+    },
+    {
+      "title": "AI, MCP and CLI",
+      "description": "CLI shipped; MCP server and bridge-day optimizer planned",
+      "icon": "tabler:robot"
+    },
+    {
+      "title": "Family planning",
+      "description": "Household profiles coordinated around school holidays",
+      "icon": "tabler:home-heart"
+    }
+  ]
+}

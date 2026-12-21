@@ -17,6 +17,9 @@
 
 ## System Overview (C4)
 
+> Presentation-ready SVG versions of both levels (light and dark) are in [docs/c4/](./docs/c4/README.md).
+> Diagrams of day counting, the vacation balance, the secure setup, the save flow and the roadmap are in [docs/diagrams/](./docs/diagrams/README.md).
+
 ### Level 1 — System Context
 
 ```mermaid

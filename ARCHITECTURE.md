@@ -17,6 +17,8 @@
 
 ## System Overview (C4)
 
+> Presentation-ready SVG versions of both levels (light and dark) are in [docs/c4/](./docs/c4/README.md).
+
 ### Level 1 — System Context
 
 ```mermaid

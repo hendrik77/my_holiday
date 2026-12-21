@@ -1,0 +1,132 @@
+{
+  "title": "My Holiday · Containers",
+  "subtext": "C4 level 2 · what runs where inside the planner",
+  "groups": [
+    {
+      "id": "people",
+      "name": "People"
+    },
+    {
+      "id": "system",
+      "name": "My Holiday",
+      "description": "Software system"
+    },
+    {
+      "id": "browser",
+      "name": "Browser",
+      "description": "Employee's device",
+      "parent": "system"
+    },
+    {
+      "id": "host",
+      "name": "Docker host",
+      "description": "Port 3001, home network",
+      "parent": "system"
+    },
+    {
+      "id": "shell",
+      "name": "Terminal",
+      "description": "Any machine",
+      "parent": "system"
+    },
+    {
+      "id": "ext",
+      "name": "External systems"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "employee",
+      "label": "Employee",
+      "description": "Plans annual leave",
+      "icon": "tabler:user",
+      "group": "people"
+    },
+    {
+      "id": "agent",
+      "label": "Power user / agent",
+      "description": "Scripts bookings",
+      "icon": "tabler:robot",
+      "group": "people"
+    },
+    {
+      "id": "spa",
+      "label": "Web app",
+      "description": "React 19, TypeScript",
+      "icon": "thesvg-color:react-light",
+      "group": "browser"
+    },
+    {
+      "id": "cli",
+      "label": "CLI",
+      "description": "Node.js, commander",
+      "icon": "tabler:terminal-2",
+      "group": "shell"
+    },
+    {
+      "id": "api",
+      "label": "API server",
+      "description": "Express, REST + SPA",
+      "icon": "thesvg-color:nodedotjs",
+      "group": "host"
+    },
+    {
+      "id": "db",
+      "label": "Database",
+      "description": "SQLite file",
+      "icon": "thesvg-color:sqlite",
+      "group": "host"
+    },
+    {
+      "id": "ferien",
+      "label": "ferien-api.de",
+      "description": "School holidays",
+      "icon": "tabler:school",
+      "group": "ext"
+    },
+    {
+      "id": "cal",
+      "label": "Calendar app",
+      "description": "Imports ICS files",
+      "icon": "tabler:calendar",
+      "group": "ext"
+    }
+  ],
+  "edges": [
+    {
+      "from": "employee",
+      "to": "spa",
+      "label": "Plans vacation"
+    },
+    {
+      "from": "agent",
+      "to": "cli",
+      "label": "Runs commands"
+    },
+    {
+      "from": "spa",
+      "to": "api",
+      "label": "REST /api/v1"
+    },
+    {
+      "from": "cli",
+      "to": "api",
+      "label": "REST, token"
+    },
+    {
+      "from": "api",
+      "to": "db",
+      "label": "Reads, writes"
+    },
+    {
+      "from": "spa",
+      "to": "ferien",
+      "label": "HTTPS, JSON"
+    },
+    {
+      "from": "spa",
+      "to": "cal",
+      "label": "ICS download"
+    }
+  ]
+}

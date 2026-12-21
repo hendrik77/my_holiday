@@ -8,6 +8,7 @@ All notable changes to My Holiday.
 
 ### Added
 - **Presentation-ready C4 diagrams** — level 1 (system context) and level 2 (containers) as light and dark SVGs in `docs/c4/`, with the JSON sources and re-render commands; linked from ARCHITECTURE.md
+- **Explainer diagrams** — day counting, vacation balance, recommended secure setup, save flow and roadmap as light and dark SVGs in `docs/diagrams/`, with JSON sources
 
 ---
 
